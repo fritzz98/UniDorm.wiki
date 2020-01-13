@@ -15,7 +15,7 @@ Our goal is to help students to find their place of residence more easily, both 
     -  Creating the Wiki
       
 [Fritz Ziernhoeld](https://github.com/fritzz98)
-    -  
+    -  Managing Git related issues
 
 [Ivaylo Kaloyanov](https://github.com/Kaloyanov)
     -  Starting Structure (HTML)
