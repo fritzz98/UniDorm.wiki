@@ -22,3 +22,9 @@ Our goal is to help students to find their place of residence more easily, both 
 
 # Our Kanban (Project board)
 We started with a 'basic Kanban' template, added a column 'testing' and renamed 'testing' into 'testing/in review'. We have been adding issues to the board which made following the process much easier. Everyone knew his/her own task and was moving it through the column depending on the task's status.
+
+We have four main columns:
+* To Do - in this column sit all new issues that are created.
+* In progress - Issues that are being solved at the moment are under "In progress".
+* Testing / In review - This column is reserved for issues that have been done and are being tested or reviewed by other members of the team.
+* Done - This is our final column, once the issue has been solved and its solution approved by the rest of the team, the issue is considered done.
