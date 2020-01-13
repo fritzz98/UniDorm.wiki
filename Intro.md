@@ -12,3 +12,5 @@ Our goal is to help students to find their place of residence more easily, both 
 [Zoran Puskar](https://github.com/zoka996)
 
 [Fritz Ziernhoeld](https://github.com/fritzz98)
+
+[Ivaylo Kaloyanov](https://github.com/Kaloyanov)
