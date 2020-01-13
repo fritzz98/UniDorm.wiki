@@ -10,6 +10,7 @@ Our goal is to help students to find their place of residence more easily, both 
 # Roles within the team
 [Edna Mutapcic](https://github.com/EdnaM95)
     -  Starting Layout (CSS changes)
+
 [Zoran Puskar](https://github.com/zoka996)
       
 [Fritz Ziernhoeld](https://github.com/fritzz98)
