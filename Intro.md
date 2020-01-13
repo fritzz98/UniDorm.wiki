@@ -8,5 +8,5 @@ Getting accepted to a dorm activated other features of the app. You will have ac
 Our goal is to help students to find their place of residence more easily, both for students from abroad who do not speak the language and do not have accommodation in the target country, as well as students who are from the this particular country.
 
 # Roles within the team
-[Fritz Ziernhoeld]  
+[Fritz Ziernhoeld] (https://github.com/fritzz98)  
 [Zoran Puskar](https://github.com/zoka996)
