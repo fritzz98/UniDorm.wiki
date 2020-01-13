@@ -20,4 +20,4 @@ Our goal is to help students to find their place of residence more easily, both 
 [Ivaylo Kaloyanov](https://github.com/Kaloyanov)
     -  Starting Structure (HTML)
 
-#Our Kanban (Project board)
+# Our Kanban (Project board)
