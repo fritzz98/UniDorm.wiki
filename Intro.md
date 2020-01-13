@@ -6,3 +6,5 @@ When you select a dorm that you are interested in, you will receive contact info
 Getting accepted to a dorm activated other features of the app. You will have access to the chatrooms, global and local ones. The global can be accessed by every member of the student dorm and local the ones only by a selected group of people (example: your dorm-chatroom).
 
 Our goal is to help students to find their place of residence more easily, both for students from abroad who do not speak the language and do not have accommodation in the target country, as well as students who are from the this particular country.
+
+# Roles within the team
